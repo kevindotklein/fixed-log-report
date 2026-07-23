@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__1e288908eea51b0745de8e963891e129: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__xme9LsM failed: No reward file found at jobs\2026-07-22__23-26-48\log-report__xme9LsM\verifier\reward.txt or jobs\2026-07-22__23-26-48\log-report__xme9LsM\verifier\reward.json
